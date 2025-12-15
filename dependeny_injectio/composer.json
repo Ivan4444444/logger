@@ -1,0 +1,19 @@
+{
+    "name": "ivan4444444/dependeny_injenctio",
+    "description": "library",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Ivan4444444\\DependenyInjenctio\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ivanvilus",
+            "email": "IVilus@schueler.hakzell.at"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {}
+}
